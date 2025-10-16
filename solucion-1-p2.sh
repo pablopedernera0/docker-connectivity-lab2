@@ -15,4 +15,4 @@ docker run -d --name bridge-app \
 alpine:latest sleep 3600
 
 # Ahora pueden comunicarse
-docker exec host-app ping bridge-app
+docker exec host-app ping -c 4 bridge-app
